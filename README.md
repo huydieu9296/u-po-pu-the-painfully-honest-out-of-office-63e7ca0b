@@ -8,9 +8,9 @@ A single out-of-office auto-reply, at most 200 characters: painfully honest abou
 
 ## Entry
 
-> Thank you for your email. I am out of the office, avoiding my inbox with the dedication I once reserved for my actual job, and will reply when enthusiasm returns.
+> I am out of the office, avoiding my inbox with the dedication I once reserved for my actual job, and will reply the moment my enthusiasm returns.
 
-162 characters, one line.
+145 characters, one line.
 
 ## Run
 

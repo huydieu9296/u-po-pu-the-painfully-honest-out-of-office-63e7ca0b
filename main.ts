@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 // painfully honest about the absence, inbox and enthusiasm,
 // yet polite enough that a manager would let it stand.
 const ENTRY =
-  "Thank you for your email. I am out of the office, avoiding my inbox with the dedication I once reserved for my actual job, and will reply when enthusiasm returns.";
+  "I am out of the office, avoiding my inbox with the dedication I once reserved for my actual job, and will reply the moment my enthusiasm returns.";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -25,8 +25,8 @@ if (existsSync(entryPath)) {
 if (TEXT.length < 1 || TEXT.length > 200) {
   throw new Error(`entry must be 1-200 characters, got ${TEXT.length}`);
 }
-if (TEXT.includes("\n")) {
-  throw new Error("entry must be a single line");
+if (TEXT.includes("\n") || (TEXT.match(/\./g) ?? []).length !== 1) {
+  throw new Error("entry must be exactly one sentence on one line");
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
