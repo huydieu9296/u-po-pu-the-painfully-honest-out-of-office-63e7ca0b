@@ -1,0 +1,11 @@
+{
+  "description": "A painfully honest out-of-office auto-reply that is still polite enough to stand (make.fun bounty entry)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-po-pu-the-painfully-honest-out-of-office-63e7ca0b",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
